@@ -168,6 +168,5 @@ A request arrives at Tomcat. Spring MVC matches the URL and verb to a controller
 - Entities carry JPA annotations directly, so the domain model is not separate from the persistence model.
 - No pagination: list endpoints return every row.
 - No authentication or authorization yet (planned with Spring Security).
-- Automated tests are incomplete: the services other than `StudentService` and the controllers still need them.
 - DTO mapping is manual, and loops are used instead of streams (deliberate while learning).
 - `NoGradesRecordedException` answering 404 is a judgment call.

@@ -94,7 +94,7 @@ curl -i http://localhost:8080/students/AM1/average
 - [x] MariaDB schema with foreign keys and constraints
 - [x] Spring Data JPA persistence
 - [x] REST API with DTOs, validation and a global exception handler
-- [ ] Automated tests for the remaining services and the controllers
+- [x] Automated tests for the remaining services and the controllers
 - [ ] Authentication and role-based access (Spring Security)
 
 ## Milestones (git tags)
