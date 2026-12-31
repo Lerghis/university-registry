@@ -18,10 +18,10 @@ Built as a learning project in stages: first a console application with handwrit
 Layered, each layer talking only to the one below it:
 
 ```
-Client -> web (controllers, DTOs, exception handler) -> service -> repository -> MariaDB
+client -> web (controllers, DTOs, exception handler) -> service -> repository -> MariaDB
 ```
 
-The `model` and `exception` packages are shared by every layer. See [ARCHITECTURE.md](ARCHITECTURE.md) for the design decisions and the reasons behind them.
+model and exception are shared across layers. See ARCHITECTURE.md for a short summary of the design choices.
 
 ## Running it
 
@@ -30,10 +30,10 @@ The `model` and `exception` packages are shared by every layer. See [ARCHITECTUR
    CREATE DATABASE university_registry CHARACTER SET utf8mb4;
    ```
    then run `docs/schema.sql` against it.
-2. Create a database user with access to that database only.
-3. Copy `src/main/resources/db.properties.example` to `src/main/resources/db.properties` and fill in the URL, username and password. This file is git-ignored.
+2. Create a database user with access only to university_registry.
+3. Copy `src/main/resources/db.properties.example` to `src/main/resources/db.properties` and fill in the URL, username and password. (`db.properties` is git-ignored).
 4. Start `RegistryApplication` from the IDE, or run `mvn spring-boot:run`.
-5. The API is now available at `http://localhost:8080`.
+5. The API runs at `http://localhost:8080`.
 
 ## API overview
 
@@ -94,7 +94,8 @@ curl -i http://localhost:8080/students/AM1/average
 - [x] MariaDB schema with foreign keys and constraints
 - [x] Spring Data JPA persistence
 - [x] REST API with DTOs, validation and a global exception handler
-- [ ] Automated tests for the remaining services and the controllers
+- [x] Automated tests for the remaining services and the controllers
+- [ ] Dockerize the application and MariaDB setup
 - [ ] Authentication and role-based access (Spring Security)
 
 ## Milestones (git tags)
